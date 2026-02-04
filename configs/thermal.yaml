@@ -1,0 +1,33 @@
+dataset:
+  train_img: "data/train/image"
+  train_ann: "data/train/gt"
+  val_img: "data/val/image"
+  val_ann: "data/val/gt"
+  image_size: 448
+
+model:
+  backbone: "convnext_tiny"
+  num_classes: 1
+  num_queries: 300
+
+training:
+  batch_size: 16
+  num_workers: 4
+  epochs: 1000
+  lr: 0.0001          
+  lr_backbone: 0.00001
+  weight_decay: 0.0001
+  grad_clip_max_norm: 0.1
+
+loss:
+  class_cost: 1.0
+  bbox_cost: 5.0
+  giou_cost: 2.0
+  eos_coef: 0.5       
+
+output:
+  dir: "save"
+  save_every: 50
+
+
+

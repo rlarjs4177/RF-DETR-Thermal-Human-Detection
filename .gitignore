@@ -1,0 +1,76 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# =========================
+# Conda / Virtual Env
+# =========================
+.env
+.venv/
+venv/
+conda/
+.env.*
+*.conda
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb
+
+# =========================
+# Data (DO NOT COMMIT)
+# =========================
+data/
+*.jpg
+*.png
+*.jpeg
+*.tiff
+*.bmp
+*.npy
+*.npz
+*.csv
+*.json
+
+# =========================
+# Model Weights / Checkpoints
+# =========================
+checkpoints/
+weights/
+runs/
+outputs/
+results/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# =========================
+# Logs / Experiments
+# =========================
+logs/
+wandb/
+tensorboard/
+events.out.tfevents*
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# =========================
+# Scripts / Temp
+# =========================
+*.sh~
+*.swp
+*.tmp
